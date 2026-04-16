@@ -19,7 +19,7 @@ AIMLCN/
 **student_wellbeing_dataset_cleaned.csv**
 - Contains cleaned student wellbeing data
 - Ready for analysis and model training
-- Includes various metrics related to student health and academic performances
+- Includes various metrics related to student health and academic performance
 
 ## 🔧 Technologies Used
 
